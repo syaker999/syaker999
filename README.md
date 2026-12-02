@@ -1,135 +1,152 @@
-# 👋 Hi, I'm Syakir Imran
 
-### 🔐 Cybersecurity Engineer | 🌐 Tech Enthusiast | 🛠️ Builder
+<!-- SYAKER | GitHub Profile README V1 -->
+
+<div align="center">
+
+<img src="./assets/banner.png" alt="SYAKER — Build. Secure. Automate." width="100%" />
+
+# Hi, I'm Syakir Imran.
+
+**Cybersecurity Engineer | Developer | Builder**
+
+Building at the intersection of cybersecurity, infrastructure and automation.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0D1B2A?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](https://www.linkedin.com/in/syaker/)
+[![Email](https://img.shields.io/badge/Email-Contact-0D1B2A?style=for-the-badge&logo=gmail&logoColor=00E5FF)](mailto:hello@syaker.com)
+![Location](https://img.shields.io/badge/Based_in-Malaysia-0D1B2A?style=for-the-badge&logoColor=00E5FF)
+
+</div>
+
+---
+
+## About Me
 
 I'm a Cybersecurity Engineer with a background in Computer Science and Computer Networking.
 
-I enjoy understanding how technology works, finding ways to make systems more secure, and building projects that help me learn something new.
+My professional experience spans web application security, vulnerability management, cyber threat intelligence, enterprise security solutions and technical automation.
 
-I'm particularly interested in:
+Beyond cybersecurity, I enjoy building software, experimenting with infrastructure and developing practical solutions to real-world problems.
 
-* 🔐 Cybersecurity & Information Security
-* 🌐 Networking & Infrastructure
-* 🛡️ Web Application & Network Security
-* ☁️ Cloud & Security
-* 🐧 Linux & System Administration
-* 📊 Security Monitoring & SIEM
-* 🤖 Automation & Scripting
-* 💻 Software & Tool Development
-* 🧪 Security Labs & Experiments
+- Working with enterprise cybersecurity technologies.
+- Building tools and automation using Python and APIs.
+- Exploring cloud security, DevSecOps and self-hosted infrastructure.
+- Continuously learning through hands-on projects and technical experimentation.
 
 ---
 
-## 🧠 What I'm Working On
+## Engineering Focus
 
-Currently exploring and building projects around:
-
-* 🔍 Vulnerability Assessment & Penetration Testing
-* 🛡️ Web Application Security
-* 🌐 Network Security
-* 📡 Security Monitoring & Log Analysis
-* ⚙️ Security Automation
-* 🐧 Linux & Infrastructure
-* ☁️ Cloud Security
-* 💻 Python & Security Tooling
+| Domain | Areas of Focus |
+| :--- | :--- |
+| **Security Engineering** | Web Application Firewalls, vulnerability management, threat intelligence and security monitoring |
+| **Infrastructure & Networking** | TCP/IP, DNS, TLS, Linux, firewalls and load balancing |
+| **Automation & Development** | Python, REST APIs, ETL pipelines, scripting and software development |
+| **Cloud & Homelab** | Cloudflare, self-hosted services, infrastructure experimentation and cloud security |
 
 ---
 
-## 🚀 Projects
+## Technology Stack
 
-I use GitHub as my technical playground — a place to build, experiment, document, and learn.
+### Programming & Automation
 
-### 🔐 Cybersecurity
+![Python](https://img.shields.io/badge/Python-0D1B2A?style=for-the-badge&logo=python&logoColor=00E5FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1B2A?style=for-the-badge&logo=javascript&logoColor=00E5FF)
+![Bash](https://img.shields.io/badge/Bash-0D1B2A?style=for-the-badge&logo=gnubash&logoColor=00E5FF)
+![Git](https://img.shields.io/badge/Git-0D1B2A?style=for-the-badge&logo=git&logoColor=00E5FF)
 
-Security tools, labs, automation, vulnerability research and defensive security projects.
+### Infrastructure & Cloud
 
-### 🌐 Networking
+![Linux](https://img.shields.io/badge/Linux-0D1B2A?style=for-the-badge&logo=linux&logoColor=00E5FF)
+![Windows](https://img.shields.io/badge/Windows-0D1B2A?style=for-the-badge&logoColor=00E5FF)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0D1B2A?style=for-the-badge&logo=cloudflare&logoColor=00E5FF)
 
-Network utilities, monitoring tools, infrastructure experiments and network security projects.
+### Security Technologies
 
-### 🤖 Automation
+![Barracuda](https://img.shields.io/badge/Barracuda-0D1B2A?style=for-the-badge)
+![Rapid7](https://img.shields.io/badge/Rapid7-0D1B2A?style=for-the-badge)
+![Cyble](https://img.shields.io/badge/Cyble-0D1B2A?style=for-the-badge)
+![Splunk](https://img.shields.io/badge/Splunk-0D1B2A?style=for-the-badge&logo=splunk&logoColor=00E5FF)
+![Metasploit](https://img.shields.io/badge/Metasploit-0D1B2A?style=for-the-badge&logo=metasploit&logoColor=00E5FF)
+![Snort](https://img.shields.io/badge/Snort-0D1B2A?style=for-the-badge)
 
-Scripts and tools designed to automate repetitive security and infrastructure tasks.
+### Data & Analytics
 
-### 💻 Development
-
-Small applications, utilities and experiments built while learning new technologies.
-
-### 🧪 Labs
-
-Hands-on environments and write-ups documenting things I've learned through experimentation.
-
----
-
-## 🛠️ Technologies & Tools
-
-### Cybersecurity
-
-`Penetration Testing` `Vulnerability Assessment` `Web Security` `WAF` `SIEM` `Security Monitoring`
-
-### Networking
-
-`TCP/IP` `DNS` `HTTP/HTTPS` `Firewalls` `VPN` `Load Balancing`
-
-### Systems
-
-`Linux` `Windows` `Bash` `PowerShell`
-
-### Development
-
-`Python` `JavaScript` `Git` `REST APIs`
-
-### Infrastructure
-
-`Docker` `Virtualization` `Cloud` `Networking`
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-0D1B2A?style=for-the-badge&logo=elasticsearch&logoColor=00E5FF)
+![Kibana](https://img.shields.io/badge/Kibana-0D1B2A?style=for-the-badge&logo=kibana&logoColor=00E5FF)
+![SQLite](https://img.shields.io/badge/SQLite-0D1B2A?style=for-the-badge&logo=sqlite&logoColor=00E5FF)
 
 ---
 
-## 📚 Currently Learning
+## Selected Projects
 
-> Always learning. Always building.
+### Cybersecurity Attack Simulator
 
-* 🔐 Advanced Cybersecurity
-* ☁️ Cloud Security
-* 🐍 Python for Security Automation
-* 🐧 Linux
-* 🌐 Advanced Networking
-* 🏗️ DevSecOps
-* 🤖 Security Automation
+An academic cybersecurity simulation project developed to explore network attack simulation, intrusion detection and security event analysis within a controlled laboratory environment.
+
+**Technologies:** Python, Metasploit, Snort, Splunk
+
+**Status:** Academic prototype — portfolio documentation planned.
+
+### Advertising Attribution System
+
+A tracking system designed to measure landing page visits, Telegram link clicks and attributed channel joins from advertising campaigns.
+
+**Technologies:** Cloudflare Workers, Cloudflare D1, JavaScript, REST APIs
+
+**Status:** Functional prototype — portfolio documentation planned.
+
+### Cyber Threat Intelligence Automation
+
+Experience developing Python-based automation workflows for extracting, processing and analyzing threat intelligence data through API integrations.
+
+**Technologies:** Python, REST APIs, Elasticsearch, ETL
+
+**Status:** Professional experience — sanitized demonstration planned.
+
+### Personal Homelab
+
+A personal learning environment for exploring Linux systems, networking, self-hosted services and infrastructure automation.
+
+**Status:** Ongoing exploration.
 
 ---
 
-## 📈 My GitHub Journey
+## Currently Exploring
 
-This profile is a record of my journey through technology.
-
-Some projects may be serious.
-Some may be experiments.
-Some may break spectacularly.
-
-That's part of learning.
-
-**Build → Break → Understand → Improve → Repeat.**
+- Cloud Security
+- DevSecOps
+- Security Automation
+- Self-hosted Infrastructure
+- Software Development
+- AI-assisted Engineering
 
 ---
 
-## 🤝 Let's Connect
+## GitHub Activity
 
-I'm always interested in technology, cybersecurity, interesting projects, and learning from other people in the community.
+<div align="center">
 
-> *"The best way to learn technology is to build with it."*
+[![GitHub Streak](https://streak-stats.demolab.com?user=syaker999&theme=transparent&hide_border=true&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF)](https://github.com/syaker999)
 
-<!--
-**syaker999/syaker999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Let's Connect
+
+I'm always interested in technology, engineering challenges, meaningful collaborations and opportunities to build practical solutions.
+
+- LinkedIn: [linkedin.com/in/syaker](https://www.linkedin.com/in/syaker/)
+- Email: [hello@syaker.com](mailto:hello@syaker.com)
+
+---
+
+<div align="center">
+
+<img src="./assets/logo.png" alt="Syaker Logo" width="85" />
+
+**S Y A K E R**
+
+*Build. Secure. Automate.*
+
+</div>
