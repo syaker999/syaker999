@@ -1,9 +1,11 @@
 
-<!-- SYAKER | GitHub Profile README V1 -->
+<!-- SYAKER | GitHub Profile README V2 -->
 
 <div align="center">
 
-<img src="./assets/banner.png" alt="SYAKER — Build. Secure. Automate." width="100%" />
+<a href="https://syaker.com/">
+  <img src="./assets/banner.png" alt="SYAKER — Build. Secure. Automate." width="100%" />
+</a>
 
 # Hi, I'm Syakir Imran.
 
@@ -11,6 +13,7 @@
 
 Building at the intersection of cybersecurity, infrastructure and automation.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-00E5FF?style=for-the-badge&logo=astro&logoColor=05080F)](https://syaker.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0D1B2A?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](https://www.linkedin.com/in/syaker/)
 [![Email](https://img.shields.io/badge/Email-Contact-0D1B2A?style=for-the-badge&logo=gmail&logoColor=00E5FF)](mailto:hello@syaker.com)
 ![Location](https://img.shields.io/badge/Based_in-Malaysia-0D1B2A?style=for-the-badge&logoColor=00E5FF)
@@ -32,6 +35,8 @@ Beyond cybersecurity, I enjoy building software, experimenting with infrastructu
 - Exploring cloud security, DevSecOps and self-hosted infrastructure.
 - Continuously learning through hands-on projects and technical experimentation.
 
+Explore my professional experience, technical capabilities, projects and credentials at **[syaker.com](https://syaker.com/)**.
+
 ---
 
 ## Engineering Focus
@@ -51,8 +56,16 @@ Beyond cybersecurity, I enjoy building software, experimenting with infrastructu
 
 ![Python](https://img.shields.io/badge/Python-0D1B2A?style=for-the-badge&logo=python&logoColor=00E5FF)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1B2A?style=for-the-badge&logo=javascript&logoColor=00E5FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1B2A?style=for-the-badge&logo=typescript&logoColor=00E5FF)
 ![Bash](https://img.shields.io/badge/Bash-0D1B2A?style=for-the-badge&logo=gnubash&logoColor=00E5FF)
 ![Git](https://img.shields.io/badge/Git-0D1B2A?style=for-the-badge&logo=git&logoColor=00E5FF)
+
+### Web Development
+
+![Astro](https://img.shields.io/badge/Astro-0D1B2A?style=for-the-badge&logo=astro&logoColor=00E5FF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1B2A?style=for-the-badge&logo=tailwindcss&logoColor=00E5FF)
+![HTML5](https://img.shields.io/badge/HTML5-0D1B2A?style=for-the-badge&logo=html5&logoColor=00E5FF)
+![CSS](https://img.shields.io/badge/CSS-0D1B2A?style=for-the-badge&logo=css&logoColor=00E5FF)
 
 ### Infrastructure & Cloud
 
@@ -77,6 +90,45 @@ Beyond cybersecurity, I enjoy building software, experimenting with infrastructu
 
 ---
 
+## Featured Project
+
+### SYAKER — Professional Portfolio
+
+<a href="https://syaker.com/">
+  <img src="https://syaker.com/images/og-image.jpg" alt="SYAKER Professional Portfolio" width="100%" />
+</a>
+
+A custom TRON-inspired professional portfolio combining responsive web development, security-conscious engineering, automated build processes and cloud infrastructure.
+
+**Technologies:** Astro, Tailwind CSS, TypeScript, JavaScript, Cloudflare Pages
+
+**Engineering highlights:**
+
+- Custom responsive design system.
+- Automated Content Security Policy with build-generated SHA-256 script hashes.
+- Optimized WebP assets and self-hosted variable fonts.
+- GitHub-integrated continuous deployment.
+- HTTPS, canonical redirects and production security headers.
+- Structured data, automated sitemap generation and web analytics.
+
+**Production performance baseline**
+
+| Lighthouse Category | Desktop | Mobile |
+| :--- | ---: | ---: |
+| Performance | 100 | 98 |
+| Accessibility | 100 | 100 |
+| Best Practices | 100 | 100 |
+| SEO | 100 | 100 |
+
+*Google PageSpeed Insights laboratory results recorded on 5 December 2026. Results may vary across testing environments.*
+
+**Status:** Live in production.
+
+[![Live Website](https://img.shields.io/badge/Live_Website-syaker.com-00E5FF?style=flat-square)](https://syaker.com/)
+[![Repository](https://img.shields.io/badge/GitHub-Source_Repository-0D1B2A?style=flat-square&logo=github&logoColor=00E5FF)](https://github.com/syaker999/syaker-portfolio)
+
+---
+
 ## Selected Projects
 
 ### Cybersecurity Attack Simulator
@@ -85,7 +137,7 @@ An academic cybersecurity simulation project developed to explore network attack
 
 **Technologies:** Python, Metasploit, Snort, Splunk
 
-**Status:** Academic prototype — portfolio documentation planned.
+**Status:** Academic prototype — detailed case study planned.
 
 ### Advertising Attribution System
 
@@ -93,7 +145,7 @@ A tracking system designed to measure landing page visits, Telegram link clicks 
 
 **Technologies:** Cloudflare Workers, Cloudflare D1, JavaScript, REST APIs
 
-**Status:** Functional prototype — portfolio documentation planned.
+**Status:** Functional prototype — detailed case study planned.
 
 ### Cyber Threat Intelligence Automation
 
@@ -136,6 +188,7 @@ A personal learning environment for exploring Linux systems, networking, self-ho
 
 I'm always interested in technology, engineering challenges, meaningful collaborations and opportunities to build practical solutions.
 
+- Portfolio: [syaker.com](https://syaker.com/)
 - LinkedIn: [linkedin.com/in/syaker](https://www.linkedin.com/in/syaker/)
 - Email: [hello@syaker.com](mailto:hello@syaker.com)
 
@@ -143,10 +196,14 @@ I'm always interested in technology, engineering challenges, meaningful collabor
 
 <div align="center">
 
-<img src="./assets/logo.png" alt="Syaker Logo" width="85" />
+<a href="https://syaker.com/">
+  <img src="./assets/logo.png" alt="Syaker Logo" width="85" />
+</a>
 
 **S Y A K E R**
 
 *Build. Secure. Automate.*
+
+[syaker.com](https://syaker.com/)
 
 </div>
